@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale"/>
+    <title>HighTower / Travel & Tour Website</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://kit.fontawesome.com/2af863679a.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  </head>  
+    <body>
+      <!--Top Bar/Navbar-->
+      <div class="site-header">
+        <div class="container nav">
+          <a class="brand" href="#home">HighTowers</a>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <nav class="menu" id="menu">
+            <ul id="sidemenu">
+              <li><a href="#home">HOME</a></li>
+              <li><a href="#destinations">ABOUT</a></li>
+              <li><a href="#about">TOUR</a></li>
+              <li><a href="#footer">PACKAGE</a></li>
+              <li><a href="#contact">CONTACT</a></li>
+              <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+          </nav>
+        </div>
+      </div>
+
+      <!--Hero-->
+      <main id="home">
+        <section class="hero">
+          <div class="container hero-card">
+            
+            <div class="hero-content">
+              <p class="eyebrow">ELEVATE YOUR TRAVEL JOURNEY</p>
+              <h1>Expeience <br>The Magic Of<br> <span class="accent">Flight!</span></h1>
+              <div class="cta-row">
+                <a class="btn primary" href="#" aria-label="Book A Trip Now">
+                  <span>Book A Trip Now</span>
+                </a>
+                <button class="play" aria-label="play video"><span class="play-icon">▶️</span></button>
+              </div>
+            </div>
+            <img src="image/pix9.jpg" alt="Airplane" class="plane"/>
+          </div>
+        </section>
+
+
+        <!--Popular Destination-->
+        <section id="destinations" class="section">
+          <div class="container">
+            <header class="section-head">
+              <h2>Popular Destination</h2>
+              <p>Discover the Most Loved Destinations Around the Globe</p>
+            </header>
+            <div class="cards-3">
+              <!--NYC-->
+              <article class="card destination">
+                <div class="media">
+                  <img src="image/pix5.jpg" alt="New York City water view"/>
+                </div>
+                <div class="card-body">
+                  <div class="title">Tradition and Futurism</div>
+                  <div class="sub">New York City, USA</div>
+                  <div class="rating"><span class="star">★</span>4.7</div>
+                </div>
+              </article>
+
+              <!--Paris-->
+              <article class="card destination">
+                <div class="media">
+                  <img src="image/pix6.jpg" alt="Paris cliffside view"/>
+                </div>
+                <div class="card-body">
+                  <div class="title">The City of Lights</div>
+                  <div class="sub">Paris, France</div>
+                  <div class="rating"><span class="star">★</span>4.5</div>
+                </div>
+              </article>
+              <!--Bali-->
+              <article class="card destination">
+                <div class="media">
+                  <img src="image/pix7.jpg" alt="Bali beach"/>
+                </div>
+                <div class="card-body">
+                  <div class="title">Island of the Gods</div>
+                  <div class="sub">Bali, Indonesia</div>
+                  <div class="rating"><span class="star">★</span>4.8</div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!--Journey Made Simple-->
+        <section class="section">
+          <div class="container">
+            <header class="section-head">
+              <h2>Journey To The Sky Made Simple!</h2>
+              <p>Effortless Planning for Your Adventure</p>
+            </header>
+
+            <div class="features">
+              <div class="feature-tile">
+                <div class="feat-icon">★</div>
+                <div class="feat-title">Seamless Booking Process</div>
+              </div>
+
+              <div class="feature-tile">
+                <div class="feat-icon">★</div>
+                <div class="feat-title">Tailored Itineraries</div>
+              </div>
+
+              <div class="feature-tile">
+                <div class="feat-icon">★</div>
+                <div class="feat-title">Expert Local Insights</div>
+              </div>
+            </div>
+
+            <figure class="wide-photo">
+              <img src="image/pix10.jpg" alt="Child running by the sea">
+            </figure>
+          </div>
+        </section>
+        <!--Unleash Wanderlust(About)-->
+        <section id="about" class="section about">
+          <div class="container">
+            <header class="section-head left">
+              <h2>UNLEASH WANDERLUST WITH HIGHTOWERS</h2>
+            </header>
+            <div class="about-grid">
+              <div class="about-copy">
+                <p>
+                  Embark on a journey like no other with stywings, where your travel dreams come to life.
+                  mission is to inspire and facilities your adventures, whether you seek the vibrant energy of
+                  bustling cityscapes, the serene beauty of pristine beaches, or the captivating history of ancient
+                  landmarks. At skywings, we provide expertly curated destinations and personalized itineraries,
+                  ensuring that every trip is tailored to your preference. Discover hidden gems, immerse
+                  yourself in diverse cultures, and create unforgeetable memorises that will last in a lifetime.
+                </p>
+                <p>
+                  with skywings as your ultimate travel companion, exploring the wonders of the world has never
+                  been easier. Our insider tips and local insights give you the tools to navigate new places with
+                  confidence and excitement. From the moment you start planning to the day you return home,
+                  we are dedicated to making your travel experience seamless and eneriching.
+                </p>
+                <a class="btn-ghost" href="#cta">Book A Flight Now</a>
+              </div>
+              <section class="stats-wrap">
+                <div class="stat-card">
+                  <div class="stat-value">10+</div>
+                  <div class="stat-sub">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-value">12k</div>
+                  <div class="stat-sub">Happy clients</div>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-value">4.8</div>
+                  <div class="stat-sub">Overall Ratings</div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+
+        <!--Discover From Above-->
+        <section class="section">
+          <div class="container">
+            <header class="section-head">
+              <h2>Discover The World From Above</h2>
+              <p>Experience Breathtaking Views and Unique Perspectives</p>
+            </header>
+
+            <div class="outline-cards">
+              <article class="outline">
+                <div class="outline-icon">★★</div>
+                <h3>Aerial<br/>Cityscapes</h3>
+                <p>Witness the architectural marvels and bustling streets from bird's-eye view, offering a Unique
+                  Perspective
+                </p>
+              </article>
+              <article class="outline">
+                <div class="outline-icon">★★</div>
+                <h3>Coastal<br/>Wonders</h3>
+                <p>
+                  Fly over pristine Coastlines and turquoise waters, revealing hidden covers and vibrant coral reefs.
+                </p>
+              </article>
+              <article class="outline">
+                <div class="outline-icon">★★</div>
+                <h3>Historic<br/>Landmarks</h3>
+                <p>
+                  Observe the grandeur of ancient castles and other significant sites in a way that ground tours
+                  can't offer.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!--Loved By + Testimonal-->
+        <section class="section">
+          <header class="section-head">
+            <h2>Loved By Over Thousand Travelers</h2>
+            <p>Discover thr stories of wanderlust and cherished memories through the eyes of our valued clients.</p>
+          </header>
+
+          <div class=" swiper testimonal-slider">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide box">
+                <div class="stars">★★★★</div>
+                 <blockquote>
+                   Skywings has completely transformed my travel experience. From finding hidden gems in bustling
+                   cities to discovering serene retreats off the beaten path, every details was thoughfully arranged.
+                   I can't recommend Skywings enough for anyone looking to elevate their travel experience!
+                 </blockquote>
+                 <div class="person">
+                  <img class="avatar" src="image/pix1.jpg" alt="John Adams">
+                  <div class="name">John Adams</div>
+                  <div class="role">Travel Blogger</div>
+                 </div>
+              </div>
+              <div class=" swiper-slide box">
+                <div class="stars">★★★★★</div>
+                 <blockquote>
+                   Skywings has completely transformed my travel experience. From finding hidden gems in bustling
+                   cities to discovering serene retreats off the beaten path, every details was thoughfully arranged.
+                   I can't recommend Skywings enough for anyone looking to elevate their travel experience!
+                 </blockquote>
+                 <div class="person">
+                  <img class="avatar" src="image/pix1.jpg" alt="John Adams">
+                  <div class="name">John Adams</div>
+                  <div class="role">Travel Blogger</div>
+                 </div>
+              </div>
+              <div class="swiper-slide box">
+                <div class="stars">★★★★</div>
+                 <blockquote>
+                   Skywings has completely transformed my travel experience. From finding hidden gems in bustling
+                   cities to discovering serene retreats off the beaten path, every details was thoughfully arranged.
+                   I can't recommend Skywings enough for anyone looking to elevate their travel experience!
+                 </blockquote>
+                 <div class="person">
+                  <img class="avatar" src="image/pix1.jpg" alt="John Adams">
+                  <div class="name">John Adams</div>
+                  <div class="role">Travel Blogger</div>
+                 </div>
+              </div>
+              <div class=" swiper-slide box">
+                <div class="stars">★★★★★</div>
+                 <blockquote>
+                   Skywings has completely transformed my travel experience. From finding hidden gems in bustling
+                   cities to discovering serene retreats off the beaten path, every details was thoughfully arranged.
+                   I can't recommend Skywings enough for anyone looking to elevate their travel experience!
+                 </blockquote>
+                 <div class="person">
+                  <img class="avatar" src="image/pix1.jpg" alt="John Adams">
+                  <div class="name">John Adams</div>
+                  <div class="role">Travel Blogger</div>
+                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--CTA anchor for button-->
+        <div id="cta"></div>
+      </main>
+      <!--Footer-->
+      <footer class="footer">
+        <div class="footer-container">
+
+          <div class="footer-about">
+            <h3 class="logo">HighTower</h3>
+            <p>Explore the world with ease and excitement through our comprehensive travel platform. Your journey
+              begins here, where seamless planning meets unforgeetable experience.
+            </p>
+            <div class="social-icons">
+              <a href=""><i class="fa-brands fa-facebook"></i></a>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+              <a href=""><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul class="links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#destinations">Flights</a></li>
+              <li><a href="#about">Hotels</a></li>
+              <li><a href="#footer">Cruise</a></li>
+            </ul>
+          </div>
+
+          <div class=" footer-contact">
+            <h4>contact Us</h4>
+            <ul>
+              <li><i class="fa-solid fa-phone"></i> +91 9876543210</li>
+              <li><i class="fa-solid fa-link"></i> info@highTowers</li>
+              <li><i class="fa-solid fa-location-dot"></i>Lagos, Nigeria</li>
+            </ul>
+            
+          </div>
+          <div class=" footer-subscribe">
+            <h4>Subscribe</h4>
+            <form id="subscribe-Form">
+              <input type="email" id="email" placeholder="Enter your email" required/>
+              <button class="btn-primary" type="submit" >Subscribe</button>
+            </form>
+            
+            <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </footer>
+      <script defer src="script.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+      <script>
+        var sidemenu = document.getElementById("sidemenu");
+        function openmenu(){
+          sidemenu.style.right="0";
+        }
+         function closemenu(){
+          sidemenu.style.right="-200px";
+        }
+      </script>
+    </body>
+</html>
